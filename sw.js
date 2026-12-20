@@ -1,6 +1,6 @@
 /* Offline service worker — cache-first for same-origin assets.
    Cross-origin requests (e.g. narration audio on object storage) pass through. */
-const CACHE = 'talk-template-v4';
+const CACHE = 'talk-template-v5';
 const CORE = [
   './', 'index.html',
   'css/theme-cambridge.css',

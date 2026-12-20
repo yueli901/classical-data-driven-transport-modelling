@@ -5,3 +5,9 @@ PhD viva presentation for the thesis *Bridging Classical and Data-Driven Transpo
 - **Esc** or the grid button — map view (pan/zoom, click a slide) · **arrows** — navigate
 - **S** speaker view · **C** pen · **Download PDF** — paper-style handout
 - Works offline after first load. Built on [talk-html-template](https://github.com/yueli901/talk-html-template).
+
+## Meet the author
+
+Built by **Yue Li**, a researcher in urban data science and AI at the University of Cambridge. Papers, code, talks and demos are collected at **[yueli.dev](https://yueli.dev)**.
+
+Talk page: [yueli.dev/talks/viva-2027](https://yueli.dev/talks/viva-2027/)

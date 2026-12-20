@@ -108,12 +108,12 @@ window.addEventListener('DOMContentLoaded', function () {
 
   /* ---- floating "Download PDF": first slide only ---- */
   function setupPdfButton() {
-    var btn = document.getElementById('dlPdf');
-    if (!btn) return;
+    var btns = ['dlPdf', 'authorLink'].map(function (id) { return document.getElementById(id); }).filter(Boolean);
+    if (!btns.length) return;
     function update() {
       var i = Reveal.getIndices();
-      if (i.h === 0 && (i.v || 0) === 0) btn.classList.remove('hidden');
-      else btn.classList.add('hidden');
+      var first = i.h === 0 && (i.v || 0) === 0;
+      btns.forEach(function (b) { b.classList.toggle('hidden', !first); });
     }
     Reveal.on('slidechanged', update); update();
   }

@@ -164,6 +164,7 @@
 .floating-btn:hover{ transform:translateY(-2px); box-shadow:0 10px 26px rgba(0,62,116,.35); }
 .floating-btn svg{ width:18px; height:18px; }
 #dlPdf{ right:26px; bottom:calc(var(--fl-h) + 22px); background:var(--camb); color:#fff; border-bottom:none; }
+#authorLink{ left:26px; bottom:calc(var(--fl-h) + 22px); background:#fff; color:var(--camb); border:2px solid var(--camb); font-size:14px; padding:8px 14px; }
 #playNarrated{ top:44px; left:16px; background:#fff; color:var(--camb); border:2px solid var(--camb); font-size:14px; padding:8px 14px; }
 #playNarrated.playing{ background:var(--camb); color:#fff; }
 .floating-btn.hidden{ opacity:0; pointer-events:none; }
